@@ -1,0 +1,31 @@
+# Backend
+backend/__pycache__/
+backend/*.pyc
+backend/.env
+backend/command_mail_center.db
+backend/.venv/
+backend/venv/
+backend/env/
+backend/.DS_Store
+backend/dist/
+backend/build/
+backend/*.egg-info/
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env.local
+frontend/.env.*.local
+frontend/.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+.DS_Store
+Thumbs.db

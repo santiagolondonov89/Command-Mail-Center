@@ -13,9 +13,9 @@ class HistoryResponse(BaseModel):
     category: str
     action_taken: str
     processed_date: datetime
-    user_notes: str = None
-    email_subject: str = None
-    email_from: str = None
+    user_notes: str | None = None
+    email_subject: str | None = None
+    email_from: str | None = None
 
     class Config:
         from_attributes = True

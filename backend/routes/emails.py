@@ -27,7 +27,7 @@ class EmailResponse(BaseModel):
     attachments: list
     received_date: datetime
     status: str
-    category: str = None
+    category: str | None = None
 
     class Config:
         from_attributes = True
